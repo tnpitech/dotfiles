@@ -9,7 +9,7 @@ autostart = ["awww-daemon", "waybar"]
 show_cheatsheet = false
 
 [appearance]
-corner_radius = 0
+corner_radius = 3
 border_width = 1
 
 [appearance.blur]
@@ -32,6 +32,10 @@ repeat_delay = 250
 follows_mouse = "always"
 hover_raises = false
 
+[input.mouse]
+accel_profile = "adaptive"
+sensitivity = 0.0
+
 [input.cursor]
 theme = "Adwaita"
 hide_when_typing = true
@@ -39,12 +43,14 @@ hide_when_typing = true
 [keybinds]
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod+D" = "spawn rofi -show drun"
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+W" = "spawn .config/rofi/wallpaper.sh"
-"Mod+S" = 'spawn grim -g "$(slurp)" - | satty -f -'
-"Mod+C" = "spawn umbriel msg cheatsheet-toggle"
 "Mod+Escape" = "session-quit"
+"Mod+D" = "spawn rofi -show drun"
+"Mod+W" = "spawn .config/rofi/wallpaper.sh"
+"Mod+S" = { action = 'spawn grim -g "$(slurp)" - | satty -f -', repeat = false }
+"Mod+C" = "spawn umbriel msg cheatsheet-toggle"
+"Mod+N" = "spawn helium-browser"
+"Mod+M" = "spawn .config/rofi/menu.sh"
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
@@ -89,12 +95,12 @@ hide_when_typing = true
 "Mod+Shift+9" = "window-move-to-workspace 9"
 
 [colors.border]
-focused = "#EBE2CCff"
-unfocused = "#2C2C2Cff"
+focused = "#464646"
+unfocused = "#2C2C2C"
 
 # Layout
 [layout]
-mode = "scrolling" # "scrolling", "dwindle", "master", or "stacking".
+mode = "scrolling"
 gap = 0
 extent_presets = [0.333, 0.5, 0.667]
 
@@ -103,11 +109,6 @@ default_extent_fraction = 0.5
 
 [[window_rule]]
 blur = true
-
-[[window_rule]]
-match.app_id = "^dev.noctalia.UmbrielSharePicker$"
-default_floating = true
-default_floating_size_px = { width = 800, height = 600 }
 
 [[window_rule]]
 match.title = "^(Picture-in-Picture|Picture in picture)$"
@@ -122,6 +123,6 @@ default_focused = false
 default_pinned = true
 
 [[window_rule]]
-match.app_id = ["com.gabm.satty", "org.pulseaudio.pavucontrol", "xdg-desktop-portal-gtk", "nmrs"]
+match.app_id = ["com.gabm.satty", "org.pulseaudio.pavucontrol", "xdg-desktop-portal-gtk", "nmrs", "blueman-manager", "^dev.noctalia.UmbrielSharePicker$"]
 default_floating = true
 default_floating_size_px = { width = 800, height = 600 }

@@ -1,6 +1,6 @@
 * {
-    font-family: "DepartureMono Nerd Font";
-    font-size: 15px;
+    font-family: "CommitMono Nerd Font";
+    font-size: 17px;
     padding: 0;
     margin: 0;
     border: none;
@@ -15,22 +15,20 @@ window#waybar {
 }
 
 #waybar > box {
-  padding: 1px 3px;
+  padding: 3px 2px;
 }
 
 #workspaces button {
-  margin: 4px 2px;
-  padding: 0 2px;
-  color: #e0e0e0;
-  background: #1c1c1c;
-  border: 1px solid #555555;
+  padding: 2px 6px;
+  color: #a09999;
 }
 
 #workspaces button.active {
-  background: #FAFBEF;
-  color: #1c1c1c;
+  color: #FAFBEF;
 }
 
+#tray,
+#custom-keyboard,
 #pulseaudio,
 #network,
 #battery {

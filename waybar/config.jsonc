@@ -8,6 +8,8 @@
   ],
   "modules-center": [],
   "modules-right": [
+    "tray",
+    "custom/keyboard",
     "network",
     "pulseaudio",
     "battery",
@@ -23,6 +25,17 @@
     "icon": true,
     "icon-size": 18,
     "separate-outputs": true
+  },
+  "tray": {
+    "icon-size": 18,
+    "spacing": 8
+  },
+  "custom/keyboard": {
+    "exec": "~/.config/waybar/scripts/keyboard-layout.py",
+    "return-type": "json",
+    "format": "󰌌 {}",
+    "on-click": "umbriel msg keyboard-layout-next",
+    "tooltip": true
   },
   "clock": {
     "format": "󰨲 {:%H:%M %a %d.%m}",

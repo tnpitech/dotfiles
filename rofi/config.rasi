@@ -1,7 +1,7 @@
 configuration {
 	modes: "drun,run,window";
-	display-drun: "";
-	font: "DepartureMono Nerd Font 13";
+	display-drun: "";
+	font: "CommitMono Nerd Font Mono 13";
 	show-icons: true;
 	sort: false;
 	sorting-method: "normal";
