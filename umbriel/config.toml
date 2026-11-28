@@ -51,6 +51,7 @@ hide_when_typing = true
 "Mod+C" = "spawn umbriel msg cheatsheet-toggle"
 "Mod+N" = "spawn helium-browser"
 "Mod+M" = "spawn .config/rofi/menu.sh"
+"Mod+E" = { action = "spawn /home/tnpitech/.local/bin/strata", repeat = false }
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"

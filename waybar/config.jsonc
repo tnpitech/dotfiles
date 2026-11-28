@@ -52,11 +52,11 @@
   "network": {
     "format": " {ifname}",
     "format-wifi": "󰤢 {essid}",
-    "format-disconnected": "󰖪  no network",
+    "format-disconnected": "󰖪 no network",
     "on-click": "nmrs"
   },
   "battery": {
-    "format": "{icon} {capacity}%",
+    "format": "{icon}{capacity}%",
     "format-charging": "{icon}{capacity}%",
     "format-plugged": "{icon}{capacity}%",
     "format-icons": {
