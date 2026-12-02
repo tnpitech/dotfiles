@@ -10,5 +10,11 @@ require("mini.diff").setup({
     signs = { add = "┃", change = "┃", delete = "┃" }
   },
 })
-require("mini.icons").setup()
+require("mini.icons").setup({
+  file = {
+    ["go.mod"] = { glyph = "󰟓", hl = "GoModSumIcon" },
+    ["go.sum"] = { glyph = "󰟓", hl = "GoModSumIcon" },
+  },
+})
+vim.api.nvim_set_hl(0, "GoModSumIcon", { fg = "#ff5f7f" })
 MiniIcons.mock_nvim_web_devicons()

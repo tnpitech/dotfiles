@@ -37,7 +37,7 @@ accel_profile = "adaptive"
 sensitivity = 0.0
 
 [input.cursor]
-theme = "Adwaita"
+theme = "macOS"
 hide_when_typing = true
 
 [keybinds]

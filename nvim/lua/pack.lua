@@ -2,7 +2,6 @@ vim.pack.add({
   "https://github.com/mason-org/mason.nvim",
   "https://github.com/mason-org/mason-lspconfig.nvim",
   "https://github.com/neovim/nvim-lspconfig",
-
   "https://github.com/nvim-lualine/lualine.nvim",
   "https://github.com/akinsho/bufferline.nvim",
   "https://github.com/stevearc/oil.nvim",
@@ -11,7 +10,6 @@ vim.pack.add({
   "https://github.com/saghen/blink.lib",
   "https://github.com/saghen/blink.cmp",
   "https://github.com/nvim-mini/mini.nvim",
-  "https://github.com/mrcjkb/rustaceanvim",
   "https://github.com/rachartier/tiny-inline-diagnostic.nvim",
   "https://github.com/ernesxavier/biomes.nvim",
   "https://github.com/rafamadriz/friendly-snippets",
@@ -19,7 +17,6 @@ vim.pack.add({
 })
 
 vim.cmd.colorscheme("biomes-end")
-require("plugins.rustaceanvim")
 require("plugins.tiny-diag")
 require("plugins.fff")
 require("plugins.oil")
